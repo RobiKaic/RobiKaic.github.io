@@ -8,6 +8,8 @@
     margin-left: -20px;
     margin-right: -20px;
     margin-top: -10px;
+    box-shadow: 2px 2px 2px 1px rgb(145, 145, 145);
+    border-radius: 30px;
 }
 
 h1 {
@@ -59,10 +61,11 @@ a:hover {
 
     #menu {
         display: block;
+        z-index: 101;
     }
 
     #nav {
-        display: none;
+        display: flex;
         position: absolute;
         top: 90%;
         right: -40px;
@@ -75,10 +78,16 @@ a:hover {
         padding: 15px;
         border-radius: 10px;
         z-index: 100;
+        transform: translateX(120%);
+        opacity: 0;
+        visibility: hidden;
+        transition: transform 0.4s ease, opacity 0.4s ease;
     }
 
     #nav.active {
-        display: flex;
+        transform: translateX(0);
+        opacity: 1;
+        visibility: visible;
     }
 
     #nav a {

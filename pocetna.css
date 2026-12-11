@@ -8,6 +8,7 @@
     margin-left: -20px;
     margin-right: -20px;
     margin-top: -10px;
+    box-shadow: 2px 2px 2px 1px rgb(145, 145, 145);
 }
 
 h1 {
@@ -48,6 +49,17 @@ a:hover {
     cursor: pointer;
 }
 
+  #pozadina {
+    height: 100%;
+    background-image: url("Rasco_pozadina.png");
+    background-size: cover;
+    background-position: relative;
+    background-repeat: no-repeat;
+    margin-top: -20px;
+    margin-left: -10px;
+    margin-right: -20px;
+}
+
 @media screen and (max-width: 600px) {
 
     #header {
@@ -59,10 +71,11 @@ a:hover {
 
     #menu {
         display: block;
+        z-index: 101;
     }
 
     #nav {
-        display: none;
+        display: flex;
         position: absolute;
         top: 90%;
         right: -40px;
@@ -75,10 +88,16 @@ a:hover {
         padding: 15px;
         border-radius: 10px;
         z-index: 100;
+        transform: translateX(120%);
+        opacity: 0;
+        visibility: hidden;
+        transition: transform 0.4s ease, opacity 0.4s ease;
     }
 
     #nav.active {
-        display: flex;
+        transform: translateX(0);
+        opacity: 1;
+        visibility: visible;
     }
 
     #nav a {
@@ -86,3 +105,8 @@ a:hover {
         text-align: center;
     }
 }
+
+    #pozadina {
+        height: 300px;
+        background-position: center;
+    }
