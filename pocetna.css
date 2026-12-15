@@ -1,3 +1,8 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
 #header {
     background-color: lightgrey;
     height: 70px;
@@ -5,9 +10,6 @@
     align-items: center;
     justify-content: space-between;
     padding: 10px 5%;
-    margin-left: -20px;
-    margin-right: -20px;
-    margin-top: -10px;
     box-shadow: 2px 2px 2px 1px rgb(145, 145, 145);
 }
 
@@ -50,15 +52,50 @@ a:hover {
 }
 
   #pozadina {
-    height: 100%;
-    background-image: url("Rasco_pozadina.png");
-    background-size: cover;
-    background-position: relative;
-    background-repeat: no-repeat;
-    margin-top: -20px;
-    margin-left: -10px;
-    margin-right: -20px;
+    width: 100%;
+    margin: 0;
+    padding: 0;
 }
+
+#pozadina img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+#Onama {
+    display: flex;
+    margin-top: 40px;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-bottom: 20px;
+}
+
+#slika{
+    height: 400px;
+    width: 800px;
+    border-radius: 20px;
+    margin-right: 200px;
+}
+
+#tekst{
+    margin-right: 200px;
+    margin-left: 150px;
+    margin-top: 30px;
+    margin-bottom: -20px;
+    background-color: lightgrey;
+    border-radius: 20px;
+    padding: 5px;
+    padding-bottom: -20px;
+    
+}
+
+p{
+    margin-left: 15px;
+    font-size: 16px;
+}
+
+
 
 @media screen and (max-width: 600px) {
 
@@ -104,9 +141,16 @@ a:hover {
         font-size: 16px;
         text-align: center;
     }
-}
 
     #pozadina {
-        height: 300px;
-        background-position: center;
+        width: 100%;
+        margin: 0;
+        padding: 0;
     }
+
+    #pozadina img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+}
